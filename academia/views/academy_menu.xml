@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="action_academy_courses" model="ir.actions.act_window">
+    <field name="name">Cursos</field>
+    <field name="res_model">academy.course</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_academy_students" model="ir.actions.act_window">
+    <field name="name">Alumnos</field>
+    <field name="res_model">academy.student</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <menuitem id="menu_academy_root" name="Gestion Cursos"/>
+  <menuitem id="menu_academy_courses" name="Cursos" parent="menu_academy_root" action="action_academy_courses"/>
+  <menuitem id="menu_academy_students" name="Alumnos" parent="menu_academy_root" action="action_academy_students"/>
+</odoo>
